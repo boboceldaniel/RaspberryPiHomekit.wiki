@@ -1,0 +1,1 @@
+This project is just a simplified version based on [Nick Farina's](https://github.com/nfarina) [homebridge](https://github.com/nfarina/homebridge) repository.
